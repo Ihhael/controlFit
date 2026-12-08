@@ -109,32 +109,39 @@
 
   | Objetivo                                | Requisito | Caso de uso | Pantalla o endpoint | Prueba o indicador |
   | --------------------------------------- | --------- | ----------- | ------------------- | ------------------ |
-  | OBJ-01 · Gestionar rutinas de ejercicio | RF-02     | pendiente   | pendiente           | pendiente          |
+  | OBJ-01 · Gestionar rutinas de ejercicio | RF-02     | pendiente   | pendiente           | P-02               |
+  | OBJ-02 · Registrar una sesión de entrenamiento | RF-03 | pendiente | pendiente | P-03 |
+  | OBJ-03 · Acceder con credenciales propias | RF-01   | pendiente   | pendiente           | P-01               |
 
   ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
-  - **Laborales y fiscales**: el proyecto se desarrolla como **proyecto personal** (sin empresa o centro que lo explote), por lo que no generan obligaciones laborales propias derivadas de una relación laboral. Si se financia a través de una ayuda, deberán cumplirse los requisitos de la convocatoria.
-  - **Protección de datos**: los usuarios registrados aportan datos personales (aunque el proyecto se usará con datos ficticios), por lo que procede el cumplimiento del **RGPD** (consentimiento, finalidad, plazo, derechos de acceso/modificación/supresión).
-  - **Prevención de riesgos**: trabajo en laboratorio informático con medidas de ergonomía y seguridad.
+  El proyecto es **personal**: lo desarrollo yo, sin empresa, sin personas contratadas y sin actividad económica. Por eso la mayoría de obligaciones **no me obligan**, y lo justifico con su norma. La excepción es la **protección de datos**, porque la aplicación guardará cuentas de usuario.
+
+  | Obligación | Norma | Qué implica en ControlFit | Estado | Fuente y fecha de acceso |
+  | --- | --- | --- | --- | --- |
+  | Laboral | RDL 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores | No hay relación laboral por cuenta ajena: no contrato a nadie ni hay nóminas, altas ni convenio que aplicar | `sin leer` | [BOE-A-2015-11430](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430) — 2026-12-08 |
+  | Protección de datos | Reglamento (UE) 2016/679 (RGPD) y LO 3/2018 (LOPDGDD) | **Me obliga si la app se usa con datos reales.** En el proyecto usaré datos ficticios, pero la diseño para cumplir: informar de la finalidad, pedir consentimiento, guardar el mínimo dato y permitir acceso, rectificación y supresión. Las contraseñas van con hash (RNF-02) | `sin leer` | [BOE-A-2018-16673](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) — 2026-12-08 |
+  | Prevención de riesgos | Ley 31/1995, de Prevención de Riesgos Laborales | No me obliga como empresario porque no tengo trabajadores. Al trabajar con pantallas, aplico ergonomía y pausas por mi cuenta | `sin leer` | [BOE-A-1995-24292](https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292) — 2026-12-08 |
+
+  **Fiscal:** al no haber actividad económica ni facturación no hay alta censal ni declaración de IVA o IRPF. Si el proyecto se convirtiera en negocio, habría que darse de alta (modelo 036/037) y declarar. **Falta fuente**: no he comprobado la norma que regula el alta censal, así que lo dejo dicho sin enlace antes que inventarlo.
 
   ## 6. Ayudas y subvenciones (CE 1h)
 
-  - **Ayuda identificada**: **Next for Industry** (CDTI), dentro de las ayudas de **Next Generation EU** para la digitalización de pymes y empresas.
+  **Ayuda identificada: Programa Kit Digital**, en el marco de **Next Generation EU**, gestionado por **Red.es**.
 
-  **Ficha de la ayuda** (investigada el 2026-11-26; los requisitos y el plazo de la convocatoria vigente deben confirmarse con el tutor):
+  **Ficha de la ayuda** (comprobada en el BOE el 2026-12-08; lo que no he podido comprobar queda marcado):
 
-  | Dato | Contenido |
-  | ---- | ---------- |
-  | Ayuda | Programa **Kit Digital** (en el marco de las ayudas de **Next Generation EU**, gestionado por el **CDTI** y la **Red.es**) |
-  | Convocatoria | [Orden TDF/39/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2070) (BOE núm. 25, de 28-01-2026), que modifica las bases reguladoras de las ayudas **Kit Digital** (Orden ETD/1498/2021) |
-  | Quién puede pedirla | Pymes y microempresas de España (segmentos I, II y III) |
-  | Qué cubre | Digitalización de pymes: creación o mejora de sitio web, comercio electrónico, gestión de procesos, factura electrónica, etc. |
-  | Cuánto | Hasta **12.000 €** (segmento I), **6.000 €** (segmento II) y **3.000 €** (segmento III); presupuesto total de la convocatoria: **3.067.000.000 €** |
-  | Plazo | Convocatoria abierta a presentación de solicitudes: del **12-12-2024 al 30-06-2025**; la convocatoria **está cerrada** desde el **31-10-2025** |
-  | Cómo se solicita | Vía telemática en la sede electrónica del programa |
-  | Estado | **Cerrada** (consultada el 2026-11-26) |
-
-  **Fuentes** (fecha de acceso: **2026-11-26**): [Orden TDF/39/2026 del BOE](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2070) · `leído`; [Ayudas Digitalización - Next Generation EU](https://nexteugeneration.com/ayudas-digitalizacion/) · `sin leer`.
+  | Dato | Contenido | Fuente y estado |
+  | ---- | --------- | --------------- |
+  | Ayuda | **Programa Kit Digital**: ayudas para la digitalización de pymes, microempresas y personas en situación de autoempleo | [BOE-A-2026-2070](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2070) — 2026-12-08 · `leído` |
+  | Norma que la regula | **Orden TDF/39/2026, de 26 de enero**, que modifica las bases reguladoras (**Orden ETD/1498/2021, de 29 de diciembre**). BOE núm. 25, de 28-01-2026; en vigor desde el 29-01-2026 | misma fuente — 2026-12-08 · `leído` |
+  | Quién la gestiona | **Red.es** | misma fuente — 2026-12-08 · `leído` |
+  | Quién puede pedirla | Pymes, microempresas y personas en situación de autoempleo | misma fuente — 2026-12-08 · `leído` |
+  | Qué cubre | Soluciones de digitalización: sitio web, comercio electrónico, gestión de procesos, factura electrónica, ciberseguridad, etc. | misma fuente — 2026-12-08 · `leído` |
+  | Presupuesto | **3.067.000.000 €** (inversión 3, componente 13) | misma fuente — 2026-12-08 · `leído` |
+  | Cuánto por beneficiario | **12.000 €** (segmento I), **6.000 €** (segmento II) y **3.000 €** (segmento III): pendiente de comprobar | `sin leer` |
+  | Plazo | **Sin fecha de cierre fija**: las bases se aplican a las ayudas que se convoquen hasta el **agotamiento total de los fondos** del Programa (art. 4) | misma fuente — 2026-12-08 · `leído` |
+  | Cómo se solicita | Vía telemática en la sede electrónica del programa | `sin leer` |
 
   ## 7. Guion de trabajo (CE 1i)
 
@@ -147,8 +154,8 @@
   | 3 · Planificación | 10-dic a 21-ene-2027 | Cronograma, riesgos y presupuesto | Ihhael | **H2** 21-ene |
   | 4 · Implementación | 21-ene a 31-mar-2027 | Desarrollo, pruebas y despliegue | Ihhael | sin hito |
   | 5 · Pruebas | 1-abr a 23-abr-2027 | Pruebas y despliegue | Ihhael | sin hito |
-  | 6 · Despliegue | 26-abr a 7-may-2027 | Publicación y guía de uso | Ihhael | **H3** 7-may |
-  | 7 · Seguimiento, control y cierre | 11-feb a 18-jun-2027 | Registro semanal, memoria y defensa | Ihhael; el tutor evalúa | sin hito |
+  | 6 · Despliegue | 26-abr a 7-may-2027 | Publicación y guía de uso | Ihhael | sin hito |
+  | 7 · Seguimiento, control y cierre | 11-feb a 18-jun-2027 | Registro semanal, memoria y defensa | Ihhael; el tutor evalúa | **H3** 7-may |
 
   ## 8. Glosario
 
