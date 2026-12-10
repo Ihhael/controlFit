@@ -1,0 +1,124 @@
+{
+  "version": "0.1.0",
+  "semana": 4,
+  "titulo": "Ciclo 4 (3-10 dic): diseño, D6 a D12",
+  "niveles": {
+    "minimo": "D6, D7, D9 y D10",
+    "completo": "Además D8, D11 y D12"
+  },
+  "ficheros": [
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D6",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "## 5.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ],
+          "tabla": {
+            "columnas": 4,
+            "filas_min": 2
+          }
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D7",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "## 6.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D9",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "#### 8.2.1",
+          "mermaid": true,
+          "sin_marcadores": [
+            "[Parte web",
+            "[RELLENAR"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D10",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "#### 8.2.2",
+          "mermaid": true,
+          "sin_marcadores": [
+            "ENTIDAD_A",
+            "[RELLENAR"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D8",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "## 7.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D11",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "#### 8.2.3",
+          "mermaid": true,
+          "sin_marcadores": [
+            "[RELLENAR",
+            "[Pantalla 1]"
+          ],
+          "tabla": {
+            "columnas": 4,
+            "filas_min": 2
+          }
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D12",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "## 9.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ],
+          "tabla": {
+            "columnas": 3,
+            "filas_min": 3
+          }
+        }
+      ]
+    }
+  ]
+}

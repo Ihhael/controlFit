@@ -1,0 +1,96 @@
+{
+  "version": "0.1.0",
+  "semana": 3,
+  "titulo": "Ciclo 3 (26 nov-3 dic): diseño, D1 a D5",
+  "niveles": {
+    "minimo": "D1 y D2",
+    "completo": "Además D3, D4 y D5"
+  },
+  "ficheros": [
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D1",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "## 1.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ],
+          "tabla": {
+            "columnas": 5,
+            "filas_min": 4,
+            "columna_estado": 4,
+            "estados_validos": [
+              "leído",
+              "sin leer"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D2",
+      "nivel": "minimo",
+      "apartados": [
+        {
+          "titulo": "## 2.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR",
+            "[nombre]"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D3",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "## 3.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ],
+          "tabla": {
+            "columnas": 3,
+            "filas_min": 3
+          }
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D4",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "## 4.",
+          "rellenado": true,
+          "sin_marcadores": [
+            "[RELLENAR"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "docs/02-diseno.md",
+      "paso": "D5",
+      "nivel": "completo",
+      "apartados": [
+        {
+          "titulo": "### 8.1",
+          "mermaid": true,
+          "sin_marcadores": [
+            "[Mi aplicación]",
+            "[RELLENAR"
+          ]
+        }
+      ]
+    }
+  ]
+}
