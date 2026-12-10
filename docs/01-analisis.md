@@ -75,9 +75,18 @@
 
   Se ha elegido como respuesta del proyecto la **aplicación web ControlFit**, que da respuesta a la necesidad de llevar el control de las sesiones de entrenamiento (rutinas, series, repeticiones, cargas) y de consultar la evolución.
 
-  Frente a las alternativas:
-  - **Libreta o hoja de cálculo**: no accesible, no acumula historial ni permite análisis de evolución.
-  - **Aplicaciones comerciales existentes** (Gympass, Fitbod, TrainingPeaks, ClassPass, Zebris): orientadas a otros segmentos (clases, resistencia, entrenamiento guiado) o que no cubren el control individual de fuerza con series/reps/carga.
+  Hoy esa tarea se hace en **libreta o hoja de cálculo**. No es un tipo de proyecto de software, pero es la referencia que hay que batir: no avisa de la progresión y los datos no se consultan con comodidad.
+
+  Se han comparado **tres tipos de respuesta** con los mismos cuatro criterios: coste, tiempo, encaje con lo que sé y encaje con los módulos de 2.º.
+
+  | Criterio | Aplicación web (ControlFit) | App móvil nativa (Kotlin) | Apps comerciales existentes |
+  | --- | --- | --- | --- |
+  | **Coste** | 0 € en licencias: Java 21, Spring Boot, MySQL y Docker no se pagan (licencias sin comprobar al detalle). El gasto real es mi tiempo y, si se publica, el alojamiento | Herramientas gratuitas (Android Studio, Kotlin). Publicar en la tienda exige una cuenta de desarrollador de pago (importe sin comprobar) | Suscripción o versión de pago por usuario (importes sin comprobar) |
+  | **Tiempo** | Medio-alto: interfaz, servidor, base de datos y despliegue, pero todo con material del ciclo | Alto: lenguaje, entorno y emulador nuevos, más la revisión de la tienda | Nulo en desarrollo, pero no queda nada que construir ni que defender |
+  | **Encaje con lo que sé** | Alto en HTML, CSS y JavaScript (`bien`); bajo en Java y SQL (`algo`) y Docker (`algo`) | Bajo: no he usado Kotlin; Java, `algo`; la interfaz no se hace con HTML ni CSS | Ninguno: no se construye nada |
+  | **Encaje con los módulos** | Cubre los cuatro: 0612, 0613, 0614 y 0615 | Solo roza 0612 y 0615; no toca 0613 ni 0614 | Ninguno |
+
+  **Decisión y motivo:** elijo la **aplicación web ControlFit** porque es el único tipo que cubre los cuatro módulos de 2.º y el que más se apoya en lo que ya sé (HTML, CSS y JavaScript), dejando Java y MySQL como lo que me toca aprender. **Descarto la app móvil nativa** porque no toca 0613 ni 0614 y me obligaría a aprender Kotlin y un entorno nuevos con el plan del MVP ya justo; el uso en el gimnasio se cubre con la web abierta en el móvil. **Descarto adaptar una app comercial** porque no hay nada que construir ni que documentar: el proyecto tiene que ser mío.
 
   ControlFit se posiciona en el **nicho del control personal de la sesión de fuerza**, frente a las soluciones del apartado 2 del [`01b-sota.md`](01b-sota.md).
 
